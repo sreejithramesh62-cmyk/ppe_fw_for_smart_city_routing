@@ -1,0 +1,4 @@
+body { margin:0; font-family: Inter, system-ui, Arial; background:#f3f6fb; color:#0b1220; }
+h1,h2,h3 { margin:0; }
+button { cursor:pointer; }
+pre { white-space:pre-wrap; word-break:break-word; }
